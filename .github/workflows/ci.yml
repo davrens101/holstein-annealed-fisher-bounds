@@ -14,7 +14,7 @@ jobs:
       - name: Source manifest
         run: |
           set -euo pipefail
-          sha256sum -c MANIFEST.sha256
+          grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
           (cd replay && sha256sum -c MANIFEST.sha256)
       - name: Manifest covers every tracked file
         run: |
@@ -34,7 +34,7 @@ jobs:
           python -m zipfile -e "$RUNNER_TEMP/release.zip" "$RUNNER_TEMP/tree"
           unzip -l "$RUNNER_TEMP/release.zip"
           test "$(find "$RUNNER_TEMP/tree" -type f | wc -l)" -eq "$(git ls-files | wc -l)"
-          (cd "$RUNNER_TEMP/tree" && sha256sum -c MANIFEST.sha256 && (cd replay && sha256sum -c MANIFEST.sha256))
+          (cd "$RUNNER_TEMP/tree" && grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c - && (cd replay && sha256sum -c MANIFEST.sha256))
       - name: Install the replay dependencies
         run: python -m pip install --disable-pip-version-check mpmath==1.3.0 numpy scipy
       - name: The replay must exit zero on the archive tree

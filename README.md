@@ -1,5 +1,7 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
+
 Zenodo: <https://doi.org/10.5281/zenodo.24413070>
 
 # Annealed Fisher bounds, normalized-minor Ward identity, and obstructions to one-contraction pairing ceilings in the Holstein model

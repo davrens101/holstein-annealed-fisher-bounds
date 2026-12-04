@@ -4,10 +4,10 @@ title: 'Replay supplement for Annealed Fisher bounds, normalized-minor Ward iden
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24413072
-url: https://supermatics.io/research/holstein-annealed-fisher-bounds
+url: https://doi.org/10.5281/zenodo.24413070
 version: 1.0.0
 date-released: 2026-11-20
 license: Apache-2.0
@@ -18,7 +18,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24413070
@@ -29,7 +29,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24372238
@@ -39,7 +39,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24374043
@@ -49,7 +49,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24380128
@@ -59,7 +59,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24384373
@@ -69,7 +69,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24408871

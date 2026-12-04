@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
 # Annealed Fisher bounds, normalized-minor Ward identity, and obstructions to one-contraction pairing ceilings in the Holstein model
+
+Check the finite examples and identities used to delimit annealed Fisher bounds on Holstein pair correlations.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `python replay/replay.py`.
+
 
 Davis Rens, SuperMatics (acquired 2026) ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
 Version 1.0.0.
@@ -93,3 +96,7 @@ finite graph. No superconducting transition is claimed and no pairing ceiling is
 
 AI agents generated the proofs, code and drafts under D. Rens' direction, and separate AI agents carried
 out the independent reviews of the cited records. This preprint has not been peer reviewed.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.

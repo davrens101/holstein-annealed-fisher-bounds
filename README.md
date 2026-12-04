@@ -1,16 +1,15 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/holstein-annealed-fisher-bounds; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-Zenodo: <https://doi.org/10.5281/zenodo.24413070>
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 # Annealed Fisher bounds, normalized-minor Ward identity, and obstructions to one-contraction pairing ceilings in the Holstein model
-Research record: [Annealed Fisher bounds, normalized-minor Ward identity, and obstructions to one-contraction pairing ceilings in the Holstein model](https://supermatics.io/research/holstein-annealed-fisher-bounds).
 
-Davis Rens, SuperMatics Inc. ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
 Version 1.0.0.
 
 Paper DOI: <https://doi.org/10.5281/zenodo.24413070>
 Replay supplement DOI: <https://doi.org/10.5281/zenodo.24413072>
-Source: <https://github.com/SuperMatics-Inc/holstein-annealed-fisher-bounds>
+Source: <https://github.com/davrens101/holstein-annealed-fisher-bounds>
 
 ## What this deposit is
 
